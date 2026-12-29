@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結するカレー冒険アプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/curry-odyssey/
+
+## ライセンス
+
+[MIT License](LICENSE)
